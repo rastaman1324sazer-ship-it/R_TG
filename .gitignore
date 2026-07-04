@@ -1,0 +1,26 @@
+# Чутливі дані — НІКОЛИ не публікуйте ці файли
+config.json
+*.session
+*.session-journal
+
+# Завантажені користувачем файли
+telegram_downloads/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

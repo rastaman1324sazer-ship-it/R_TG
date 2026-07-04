@@ -1,0 +1,2 @@
+telethon>=1.36
+tqdm>=4.66
